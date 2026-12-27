@@ -6,7 +6,7 @@
 - **Provider: GitHub Releases** (`electron-builder.json`):
 
   ```json
-  "publish": { "provider": "github", "owner": "gabrieleforestieri0912-lab", "repo": "Voiceflow", "releaseType": "release" }
+  "publish": { "provider": "github", "owner": "gabvertex", "repo": "Voiceflow", "releaseType": "release" }
   ```
 
   È lo stesso feed che alimenta `/api/latest` sul sito: così la landing non può dire "v0.1.1" mentre l'updater cerca "0.1.0".

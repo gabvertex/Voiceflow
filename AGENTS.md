@@ -6,7 +6,7 @@
 ## Salvataggio su GitHub (preferenza utente permanente)
 - Quando l'utente chiede di "salvare", "salva tutto", oppure a fine di ogni
   sessione di lavoro significativa: fai commit + push su GitHub.
-- Repo: `https://github.com/gabrieleforestieri0912-lab/Voiceflow.git`
+- Repo: `https://github.com/gabvertex/Voiceflow.git`
 - Branch principale: `main`
 - Procedura standard:
   1. `git status` e `git diff --stat` per verificare cosa è cambiato.

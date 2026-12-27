@@ -62,7 +62,7 @@ const CHECK_INTERVAL_MS = Number(process.env.VOICEFLOW_UPDATE_INTERVAL_MS ?? "")
 // 20s dopo l'avvio: non compete con hotkey/onboarding. Override per QA/CI.
 const FIRST_CHECK_DELAY_MS = Number(process.env.VOICEFLOW_UPDATE_FIRST_CHECK_MS ?? "") || 20 * 1000;
 const SNOOZE_MS = 24 * 60 * 60 * 1000; // "Più tardi" = 24h di silenzio
-const RELEASE_URL = "https://github.com/gabrieleforestieri0912-lab/Voiceflow/releases/latest";
+const RELEASE_URL = "https://github.com/gabvertex/Voiceflow/releases/latest";
 
 let autoUpdater: AutoUpdaterLike | null = null;
 let checkTimer: NodeJS.Timeout | null = null;

@@ -135,7 +135,7 @@ Trovati eseguendo i moduli reali sotto Electron (verifica del loop):
 
 ### Fatto (richiedeva accessi remoti)
 
-1. **Repo GitHub pubblico**: <https://github.com/gabrieleforestieri0912-lab/voiceflow>.
+1. **Repo GitHub pubblico**: <https://github.com/gabvertex/voiceflow>.
    Pushati `main` (branch di default) e `feature/voiceflow-day1-20260911-124406`.
 2. **Vercel collegato e deployato in produzione**. Scope **`Vertex` / `vertex-9`**, non `StackUp`:
    `stackup` è un *progetto* dentro Vertex, non un team, quindi non era selezionabile come scope.

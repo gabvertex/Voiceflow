@@ -48,7 +48,7 @@
   },
   "publish": {
     "provider": "github",
-    "owner": "gabrieleforestieri0912-lab",
+    "owner": "gabvertex",
     "repo": "Voiceflow",
     "releaseType": "release"
   }

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     "Scarica VoiceFlow per Windows 10/11 64-bit: detta in qualsiasi app con una scorciatoia.",
 };
 
-const RELEASES_URL = "https://github.com/gabrieleforestieri0912-lab/Voiceflow/releases";
+const RELEASES_URL = "https://github.com/gabvertex/Voiceflow/releases";
 const INSTALLER_URL = `${RELEASES_URL}/latest/download/VoiceFlow-Setup.exe`;
 
 const REQUIREMENTS = [

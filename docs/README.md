@@ -3,7 +3,7 @@
 Monorepo: **Web** (root Next.js) + **Desktop** (`desktop/`, Electron) + **Mobile** (`mobile/`, Flutter).
 
 ```
-.                        # repo unico — https://github.com/gabrieleforestieri0912-lab/Voiceflow
+.                        # repo unico — https://github.com/gabvertex/Voiceflow
 ├── app/                 # Web: App Router (`/`, `/download`, `/desktop`)
 ├── components/landing/  # Web: sezioni landing (Fase 0-9)
 ├── lib/                 # Web: animations.ts / content.ts / compat.ts / models.ts / supabase/
